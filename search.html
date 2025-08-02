@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="search.css"/>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href ="/">Home</a>
+            <a href ="/about.html">About</a>
+            <a href ="/contact.html">Contact</a>
+        </div>
+        <div class="main">
+            <div class="search">
+                <form id="searchForm">
+                    <label for="searchDistrict">Search District</label>
+                    <select id="searchDistrict" name="search">
+                        <option value="all" selected>All</option>
+                        <option value="agra">Agra</option>
+                        <option value="aligarh">Aligarh</option>
+                        <option value="ambedkar-nagar">Ambedkar Nagar</option>
+                        <option value="amethi">Amethi</option>
+                        <option value="amroha">Amroha</option>
+                        <option value="auraiya">Auraiya</option>
+                        <option value="azamgarh">Azamgarh</option>
+                        <option value="baghpat">Baghpat</option>
+                        <option value="bahraich">Bahraich</option>
+                        <option value="ballia">Ballia</option>
+                        <option value="balrampur">Balrampur</option>
+                        <option value="banda">Banda</option>
+                        <option value="barabanki">Barabanki</option>
+                        <option value="bareilly">Bareilly</option>
+                        <option value="basti">Basti</option>
+                        <option value="bhadohi">Bhadohi</option>
+                        <option value="bijnor">Bijnor</option>
+                        <option value="bulandshahr">Bulandshahr</option>
+                        <option value="chandauli">Chandauli</option>
+                        <option value="chitrakoot">Chitrakoot</option>
+                        <option value="deoria">Deoria</option>
+                        <option value="etah">Etah</option>
+                        <option value="etawah">Etawah</option>
+                        <option value="farrukhabad">Farrukhabad</option>
+                        <option value="fatehpur">Fatehpur</option>
+                        <option value="firozabad">Firozabad</option>
+                        <option value="gautam-buddha-nagar">Gautam Buddha Nagar</option>
+                        <option value="ghaziabad">Ghaziabad</option>
+                        <option value="gonda">Gonda</option>
+                        <option value="gorakhpur">Gorakhpur</option>
+                        <option value="hamirpur">Hamirpur</option>
+                        <option value="hapur">Hapur</option>
+                        <option value="hardoi">Hardoi</option>
+                        <option value="hathras">Hathras</option>
+                        <option value="jaunpur">Jaunpur</option>
+                        <option value="jhansi">Jhansi</option>
+                        <option value="kannauj">Kannauj</option>
+                        <option value="kanpur-dehat">Kanpur Dehat</option>
+                        <option value="kanpur-nagar">Kanpur Nagar</option>
+                        <option value="kaushambi">Kaushambi</option>
+                        <option value="lakhimpur-kheri">Lakhimpur Kheri</option>
+                        <option value="lalitpur">Lalitpur</option>
+                        <option value="lucknow">Lucknow</option>
+                        <option value="madanpur">Madanpur</option>
+                        <option value="maharajganj">Maharajganj</option>
+                        <option value="mathura">Mathura</option>
+                        <option value="mau">Mau</option>
+                        <option value="mirzapur">Mirzapur</option>
+                        <option value="moradabad">Moradabad</option>
+                        <option value="muzaffarnagar">Muzaffarnagar</option>
+                        <option value="pilibhit">Pilibhit</option>
+                        <option value="pratapgarh">Pratapgarh</option>
+                        <option value="rae-bareli">Rae Bareli</option>
+                        <option value="ramabai-nagar">Ramabai Nagar</option>
+                        <option value="rampur">Rampur</option>
+                        <option value="saharanpur">Saharanpur</option>
+                        <option value="sant-kabeer-nagar">Sant Kabir Nagar</option>
+                        <option value="sant-ravidas-nagar">Sant Ravidas Nagar</option>
+                        <option value="shahjahanpur">Shahjahanpur</option>
+                        <option value="shamli">Shamli</option>
+                        <option value="siddharthnagar">Siddharthnagar</option>
+                        <option value="sitapur">Sitapur</option>
+                        <option value="sonbhadra">Sonbhadra</option>
+                        <option value="sultanpur">Sultanpur</option>
+                        <option value="unnao">Unnao</option>
+                        <option value="varanasi">Varanasi</option>
+                    </select>
+
+                    <label for="searchBloodGroup">Blood Group</label>
+                    <select id="searchBloodGroup" name="bloodgroup">
+                        <option value="all" selected>All</option>
+                        <option value="a+">A+</option>
+                        <option value="a-">A-</option>
+                        <option value="b+">B+</option>
+                        <option value="b-">B-</option>
+                        <option value="ab+">AB+</option>
+                        <option value="ab-">AB-</option>
+                        <option value="o+">O+</option>
+                        <option value="o-">O-</option>
+                    </select>
+
+                    <label for="searchPincode">Pincode</label>
+                    <input type="text" id="searchPincode" name="pincode" placeholder="" />
+
+                    <button type="submit">Search</button>
+                    <a href="/" class="back-link">Back</a>
+                </form>
+
+                <div id="results" ></div>
+  
+                
+            </div>
+           
+              
+        </div>
+      
+    </div>
+    
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

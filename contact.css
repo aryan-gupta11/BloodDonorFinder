@@ -1,0 +1,17 @@
+.main{
+    width: 100%;
+    height: calc(100vh - 60px);
+    background:url(pattern.jpg) no-repeat center center fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contact{
+    text-align: center;
+    background-color: rgb(202, 200, 200);
+    color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+}

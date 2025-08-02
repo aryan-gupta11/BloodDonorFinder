@@ -1,0 +1,28 @@
+.main_container {
+
+    width: 100%;
+    height: calc(100vh - 60px);
+    padding-top: 50px;
+    text-align: center;
+    display: inline-block;
+
+}
+.red {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.a_link  {
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: red;
+    border-radius: 50px;
+}
+.blood_image {
+    height: 250px;
+    margin-top: 210px;
+}
